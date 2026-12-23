@@ -1,6 +1,18 @@
 cookbook-k2http CHANGELOG
 ===============
 
+## 1.0.0
+
+  - Miguel Negrón
+    - [0c238c9] Merge pull request #23 from redBorder/improvement/#27292_remove_consul
+  - manegron
+    - [0c238c9] Merge pull request #23 from redBorder/improvement/#27292_remove_consul
+    - [e36d532] Remove consul dependencies
+  - Felix Lopez Da Silva
+    - [d400bed] Release 0.4.0
+  - Juan Soto
+    - [67ce5fd] Improvement/#26935 use kafka2x in the redborder-k2http service (#21)
+
 ## 0.4.0
 
   - Juan Soto
