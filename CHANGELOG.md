@@ -1,6 +1,13 @@
 cookbook-k2http CHANGELOG
 ===============
 
+## 1.0.1
+
+  - Miguel Negrón
+    - [9042064] Merge pull request #24 from redBorder/feature/sbom
+  - manegron
+    - [9042064] Generate the SBOM and the vulnerability report of each release
+
 ## 1.0.0
 
   - Miguel Negrón
