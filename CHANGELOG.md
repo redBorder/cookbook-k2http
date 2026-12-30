@@ -1,6 +1,13 @@
 cookbook-k2http CHANGELOG
 ===============
 
+## 1.0.2
+
+  - Miguel Negrón
+    - [74976d4] Merge pull request #25 from redBorder/improvement/#27985_pin_ci_tools
+  - manegron
+    - [50b01d8] Pin the CI tools and restrict the workflow token
+
 ## 1.0.1
 
   - Miguel Negrón
