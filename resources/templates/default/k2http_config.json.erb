@@ -27,7 +27,10 @@
     "method": "POST",
     "framing": "concatenated",
     "compression": "zlib",
-    "insecure": <%= node['redborder']['proxy']['insecure'].nil? ? 'false' : ((node['redborder']['proxy']['insecure'] == true || node['redborder']['proxy']['insecure'] == 'true' || node['redborder']['proxy']['insecure'] == '1') ? 'true' : 'false') %>,
+    "insecure": <%= ::File.exist?("/etc/redborder/manager-tls/http2k.#{node['redborder']['cdomain']}") ? 'false' : node['redborder']['proxy']['insecure'].nil? ? 'false' : ((node['redborder']['proxy']['insecure'] == true || node['redborder']['proxy']['insecure'] == 'true' || node['redborder']['proxy']['insecure'] == '1') ? 'true' : 'false') %>,
+<% if ::File.exist?('/etc/redborder/manager-ca.crt') -%>
+    "ca_file": "/etc/redborder/manager-ca.crt",
+<% end -%>
     "timeout": "15s"
   },
   "stats_port": 7989,
